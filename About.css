@@ -1,0 +1,217 @@
+.about-page {
+  font-family: Arial, sans-serif;
+  color: #17324d;
+  background: #f5f9fc;
+}
+
+/* Hero */
+.about-hero {
+  padding: 100px 20px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(120deg, #063970, #087f8c, #20a56b);
+}
+
+.about-label,
+.section-tag {
+  display: inline-block;
+  color: #20a56b;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.about-label {
+  color: #c5ffe1;
+}
+
+.about-hero h1 {
+  font-size: clamp(35px, 5vw, 58px);
+  margin: 20px 0;
+}
+
+.about-hero h1 span {
+  color: #9dffbd;
+}
+
+.about-hero p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+.about-button {
+  display: inline-block;
+  padding: 14px 27px;
+  border-radius: 30px;
+  background: white;
+  color: #087f8c;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.about-button:hover {
+  background: #20a56b;
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* Story */
+.about-story {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 50px;
+  align-items: center;
+  padding: 85px 10%;
+}
+
+.story-content h2,
+.purpose-heading h2,
+.about-why h2 {
+  font-size: 34px;
+  margin: 18px 0;
+}
+
+.story-content p,
+.purpose-card p,
+.why-grid p {
+  color: #607080;
+  line-height: 1.8;
+}
+
+.story-visual {
+  padding: 55px 25px;
+  text-align: center;
+  border-radius: 22px;
+  color: white;
+  background: linear-gradient(135deg, #087f8c, #20a56b);
+  box-shadow: 0 12px 30px rgba(0, 80, 100, 0.15);
+}
+
+.story-icon {
+  font-size: 65px;
+}
+
+.story-visual h3 {
+  font-size: 25px;
+}
+
+/* Mission and Vision */
+.about-purpose {
+  padding: 75px 8%;
+  background: #eaf4f7;
+  text-align: center;
+}
+
+.purpose-heading p {
+  color: #607080;
+}
+
+.purpose-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 45px;
+}
+
+.purpose-card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0, 50, 80, 0.06);
+  transition: 0.3s;
+}
+
+.purpose-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 80, 100, 0.12);
+}
+
+.purpose-icon {
+  font-size: 40px;
+}
+
+.purpose-card h3 {
+  color: #087f8c;
+}
+
+/* Why choose us */
+.about-why {
+  padding: 85px 8%;
+  text-align: center;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-top: 45px;
+}
+
+.why-grid > div {
+  padding: 25px 15px;
+  background: white;
+  border-radius: 15px;
+}
+
+.why-grid span {
+  font-size: 38px;
+}
+
+.why-grid h3 {
+  color: #087f8c;
+}
+
+/* Closing */
+.about-closing {
+  padding: 75px 20px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(120deg, #063970, #087f8c);
+}
+
+.about-closing h2 {
+  font-size: 32px;
+}
+
+.about-closing p {
+  line-height: 1.8;
+}
+
+.closing-button {
+  margin-top: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-story {
+    grid-template-columns: 1fr;
+    padding: 55px 7%;
+  }
+
+  .purpose-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-hero {
+    padding: 70px 18px;
+  }
+}
+
+@media (max-width: 450px) {
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .story-content h2,
+  .purpose-heading h2,
+  .about-why h2 {
+    font-size: 28px;
+  }
+}
